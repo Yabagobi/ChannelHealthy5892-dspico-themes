@@ -1,0 +1,132 @@
+{
+    "type": "custom",
+    "name": "femme soule",
+    "description": "drunken goddess reflux theme",
+    "author": "ChannelHealthy5892",
+    "primaryColor": {
+        "r": 236,
+        "g": 55,
+        "b": 134
+    },
+    "darkTheme": true,
+    "topIcon": {
+        "position": {
+            "x": 24,
+            "y": 130
+        },
+        "blendColor": {
+            "r": 200,
+            "g": 200,
+            "b": 200
+        }
+    },
+    "topBannerTextLine0": {
+        "position": {
+            "x": 65,
+            "y": 126
+        },
+        "width": 176,
+        "textColor": {
+            "r": 236,
+            "g": 55,
+            "b": 134
+        },
+        "blendColor": {
+            "r": 38,
+            "g": 27,
+            "b": 38
+        }
+    },
+    "topBannerTextLine1": {
+        "position": {
+            "x": 65,
+            "y": 139
+        },
+        "width": 176,
+        "textColor": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+        },
+        "blendColor": {
+            "r": 38,
+            "g": 27,
+            "b": 38
+        }
+    },
+    "topBannerTextLine2": {
+        "position": {
+            "x": 65,
+            "y": 152
+        },
+        "width": 176,
+        "textColor": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+        },
+        "blendColor": {
+            "r": 38,
+            "g": 27,
+            "b": 38
+        }
+    },
+    "topFileNameText": {
+        "position": {
+            "x": 18,
+            "y": 166
+        },
+        "width": 220,
+        "textColor": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+        },
+        "blendColor": {
+            "r": 38,
+            "g": 27,
+            "b": 38
+        }
+    },
+    "gridIcon": {
+        "blendColor": {
+            "r": 200,
+            "g": 200,
+            "b": 200
+        }
+    },
+    "bannerListIcon": {
+        "blendColor": {
+            "r": 200,
+            "g": 200,
+            "b": 200
+        }
+    },
+    "bannerListTextLine0": {
+        "textColor": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+        }
+    },
+    "bannerListTextLine1": {
+        "textColor": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+        }
+    },
+    "bannerListTextLine2": {
+        "textColor": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+        }
+    },
+    "topCover": {
+        "position": {
+            "x": 135,
+            "y": 16
+        }
+    }
+}
